@@ -1,0 +1,3 @@
+[submodule "QKmeans"]
+	path = QKmeans
+	url = https://github.com/AlessandroPoggiali/QKmeans.git

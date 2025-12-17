@@ -1,0 +1,7 @@
+qiskit[visualization]
+qiskit-aer
+qiskit-algorithms
+matplotlib
+scikit-learn
+pandas
+pyclustering
